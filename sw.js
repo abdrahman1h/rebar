@@ -1,6 +1,7 @@
 // ڕێبەر: پاشەکەوتکردنی ئەپ بۆ کارکردن بێ ئینتەرنێت
-const CACHE = 'rebar-v1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+// (Service Worker دەبێت JavaScript بێت، چونکە وێبگەڕ تەنها ئەوە قبووڵ دەکات)
+const CACHE = 'rebar-v2';
+const ASSETS = ['./', './index.html', './main.py', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
